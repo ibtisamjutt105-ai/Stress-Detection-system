@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+bin/
+lib/
+include/
+
+# Python caching & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Large datasets & zip archives
+Stress-Detection-Dataset/
+Stress-Detection-Dataset.zip
+*.zip
+*.tar.gz
+*.tgz
+
+# IDE configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
