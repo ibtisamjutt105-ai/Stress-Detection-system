@@ -1,4 +1,4 @@
-# 🌌 CalmSphere AI — Facial Expression Stress Analytics & Wellness Suite
+# 🌌 Facial Expression Stress Analytics & Wellness Suite
 
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg?style=for-the-badge&logo=python)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100.0%2B-009688.svg?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
